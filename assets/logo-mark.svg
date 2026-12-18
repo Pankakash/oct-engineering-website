@@ -1,15 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="OCT Scan">
-  <rect x="2" y="2" width="116" height="116" rx="26" fill="#2A2E33"/>
-  <g stroke="#8A9097" stroke-width="5" stroke-linecap="round">
-    <line x1="36" y1="20" x2="36" y2="100"/>
-    <line x1="60" y1="20" x2="60" y2="100"/>
-    <line x1="84" y1="20" x2="84" y2="100"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Cognitive Engineering">
+  <defs>
+    <linearGradient id="cm-syn" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <radialGradient id="cm-core" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.35" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="116" height="116" rx="26" fill="#0B1F3A"/>
+  <!-- isometric braced frame (scaled from the full logo) -->
+  <g transform="translate(2.8 2) scale(0.52)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- hidden members -->
+    <path d="M110 130 L170.6 165 M110 130 L49.4 165 M110 130 L110 39 M110 84.5 L170.6 119.5 M110 84.5 L49.4 119.5"
+          stroke="#8A9AB0" stroke-opacity="0.45" stroke-width="3" stroke-dasharray="6 6"/>
+    <!-- columns, beams -->
+    <g stroke="#E6ECF5" stroke-width="6">
+      <path d="M170.6 165 L170.6 74 M49.4 165 L49.4 74 M110 200 L110 109"/>
+      <path d="M110 39 L170.6 74 L110 109 L49.4 74 Z"/>
+      <path d="M49.4 119.5 L110 154.5 L170.6 119.5"/>
+      <path d="M49.4 165 L110 200 L170.6 165"/>
+    </g>
+    <!-- braces -->
+    <path d="M170.6 165 L110 154.5 L170.6 74 M49.4 165 L110 154.5 L49.4 74" stroke="#E6ECF5" stroke-width="4"/>
+    <!-- synapses -->
+    <g stroke="url(#cm-syn)" stroke-width="3.6">
+      <path d="M134 100 Q140 60 110 39"/>
+      <path d="M134 100 Q160 95 170.6 74"/>
+      <path d="M134 100 Q90 70 49.4 74"/>
+      <path d="M134 100 Q150 120 170.6 119.5"/>
+      <path d="M134 100 Q85 100 49.4 119.5"/>
+      <path d="M134 100 Q135 135 110 154.5"/>
+      <path d="M134 100 Q165 130 170.6 165"/>
+    </g>
+    <!-- dendrites -->
+    <path d="M110 39 L110 22 M110 30 L100 18 M110 30 L120 18" stroke="#22D3EE" stroke-width="3.4"/>
+    <!-- neuron nodes -->
+    <g fill="#0B1F3A" stroke="#22D3EE" stroke-width="4">
+      <circle cx="110" cy="39" r="7"/>
+      <circle cx="170.6" cy="74" r="7"/>
+      <circle cx="49.4" cy="74" r="7"/>
+      <circle cx="110" cy="109" r="7"/>
+      <circle cx="170.6" cy="119.5" r="7"/>
+      <circle cx="49.4" cy="119.5" r="7"/>
+      <circle cx="110" cy="154.5" r="7"/>
+      <circle cx="170.6" cy="165" r="7" stroke="#E6ECF5"/>
+      <circle cx="49.4" cy="165" r="7" stroke="#E6ECF5"/>
+      <circle cx="110" cy="200" r="7" stroke="#E6ECF5"/>
+    </g>
+    <circle cx="134" cy="100" r="17" fill="#22D3EE" fill-opacity="0.22"/>
+    <circle cx="134" cy="100" r="11" fill="url(#cm-core)"/>
   </g>
-  <g stroke="#5E646B" stroke-width="5" stroke-linecap="round">
-    <line x1="20" y1="36" x2="100" y2="36"/>
-    <line x1="20" y1="84" x2="100" y2="84"/>
-  </g>
-  <line x1="14" y1="60" x2="106" y2="60" stroke="#F07A2A" stroke-width="6" stroke-linecap="round"/>
-  <circle cx="84" cy="60" r="11" fill="#2A2E33" stroke="#F07A2A" stroke-width="5"/>
-  <circle cx="84" cy="60" r="3.5" fill="#F07A2A"/>
 </svg>

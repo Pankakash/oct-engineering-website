@@ -1,8 +1,8 @@
-# OCT Engineering – company website
+# Cognitive Engineering – company website
 
-Static website for **OCT Engineering Limited**, a New Zealand structural engineering consultancy offering machine learning, structural engineering integration, harness development and full design-cycle delivery from brief to IFC drawings and construction.
+Static website for **Cognitive Engineering Limited**, a New Zealand structural engineering consultancy offering machine learning, structural engineering integration, harness development and full design-cycle delivery from brief to IFC drawings and construction.
 
-It uses the same design system as the OCT Scan site: a graphite and grey palette with orange highlights, Space Grotesk and Inter fonts, and the Grid logo mark.
+It uses the Cognitive Engineering brand: a navy palette with cyan-to-violet highlights, Space Grotesk and Inter fonts, and the braced-frame-with-neurons logo (`assets/logo-mark.svg` icon, `assets/logo-full.svg` full logo with wordmark).
 
 ## Pages
 
@@ -15,7 +15,8 @@ It uses the same design system as the OCT Scan site: a graphite and grey palette
 | `team.html` | Staff profiles (placeholders: replace with real people) and memberships |
 | `contact.html` | Enquiry form and contact details |
 | `assets/style.css` | Shared styles |
-| `assets/logo-mark.svg` | Logo mark |
+| `assets/logo-mark.svg` | Logo mark (icon, favicon) |
+| `assets/logo-full.svg` | Full logo with wordmark (light backgrounds) |
 
 There's no build step. It's plain HTML and CSS.
 
@@ -24,7 +25,7 @@ There's no build step. It's plain HTML and CSS.
 - [ ] Replace every `[placeholder]`: names, phone, address, NZBN, GST and project clients.
 - [ ] Add real staff and project photos (with permission).
 - [ ] Set up a Formspree (or Netlify Forms) endpoint and replace `YOUR_FORM_ID` in `contact.html`.
-- [ ] Register the domain (e.g. `octengineering.co.nz`) and set up email.
+- [ ] Register the domain (e.g. `cognitiveengineering.co.nz`) and set up email.
 - [ ] Only list qualifications, memberships and software you actually hold or use.
 
 ## Hosting
