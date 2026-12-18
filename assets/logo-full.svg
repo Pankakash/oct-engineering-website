@@ -2,13 +2,13 @@
   <title>Cognitive Engineering — Structural Design</title>
   <defs>
     <linearGradient id="synapse" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#22D3EE"/>
-      <stop offset="1" stop-color="#7C3AED"/>
+      <stop offset="0" stop-color="#F07A2A"/>
+      <stop offset="1" stop-color="#C2410C"/>
     </linearGradient>
     <radialGradient id="core" cx="0.4" cy="0.35" r="0.7">
       <stop offset="0" stop-color="#FFFFFF"/>
-      <stop offset="0.35" stop-color="#22D3EE"/>
-      <stop offset="1" stop-color="#7C3AED"/>
+      <stop offset="0.35" stop-color="#F07A2A"/>
+      <stop offset="1" stop-color="#C2410C"/>
     </radialGradient>
     <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="3" result="b"/>
@@ -19,13 +19,13 @@
   <!-- ===== ICON: isometric 2-storey structural frame ===== -->
   <g transform="translate(10,10)">
     <!-- hidden (back) members: dashed -->
-    <g stroke="#0B1F3A" stroke-width="2" stroke-opacity="0.35" stroke-dasharray="4 4" stroke-linecap="round" fill="none">
+    <g stroke="#1F2226" stroke-width="2" stroke-opacity="0.35" stroke-dasharray="4 4" stroke-linecap="round" fill="none">
       <path d="M110 130 L170.6 165 M110 130 L49.4 165 M110 130 L110 39"/>
       <path d="M110 84.5 L170.6 119.5 M110 84.5 L49.4 119.5"/>
     </g>
 
     <!-- visible frame: columns, beams, braces -->
-    <g stroke="#0B1F3A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g stroke="#1F2226" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
       <!-- columns -->
       <path d="M170.6 165 L170.6 74 M49.4 165 L49.4 74 M110 200 L110 109"/>
       <!-- roof level -->
@@ -36,7 +36,7 @@
       <path d="M49.4 165 L110 200 L170.6 165"/>
     </g>
     <!-- bracing -->
-    <g stroke="#0B1F3A" stroke-width="2.2" stroke-linecap="round" fill="none">
+    <g stroke="#1F2226" stroke-width="2.2" stroke-linecap="round" fill="none">
       <path d="M170.6 165 L110 154.5 L170.6 74"/>
       <path d="M49.4 165 L110 154.5 L49.4 74"/>
     </g>
@@ -62,16 +62,16 @@
       <path d="M110 39 L110 24 M110 30 L101 20 M110 30 L119 20"/>
       <path d="M170.6 74 L184 64 M178 69 L182 57 M178 69 L192 70"/>
       <path d="M49.4 74 L36 64 M42 69 L38 57 M42 69 L28 70"/>
-      <circle cx="101" cy="20" r="1.8" fill="#22D3EE" stroke="none"/>
-      <circle cx="119" cy="20" r="1.8" fill="#22D3EE" stroke="none"/>
-      <circle cx="182" cy="57" r="1.8" fill="#7C3AED" stroke="none"/>
-      <circle cx="192" cy="70" r="1.8" fill="#7C3AED" stroke="none"/>
-      <circle cx="38" cy="57" r="1.8" fill="#22D3EE" stroke="none"/>
-      <circle cx="28" cy="70" r="1.8" fill="#22D3EE" stroke="none"/>
+      <circle cx="101" cy="20" r="1.8" fill="#F07A2A" stroke="none"/>
+      <circle cx="119" cy="20" r="1.8" fill="#F07A2A" stroke="none"/>
+      <circle cx="182" cy="57" r="1.8" fill="#C2410C" stroke="none"/>
+      <circle cx="192" cy="70" r="1.8" fill="#C2410C" stroke="none"/>
+      <circle cx="38" cy="57" r="1.8" fill="#F07A2A" stroke="none"/>
+      <circle cx="28" cy="70" r="1.8" fill="#F07A2A" stroke="none"/>
     </g>
 
     <!-- frame nodes as neurons -->
-    <g fill="#FFFFFF" stroke="#22D3EE" stroke-width="2.4">
+    <g fill="#FFFFFF" stroke="#F07A2A" stroke-width="2.4">
       <circle cx="110" cy="39" r="4.6"/>
       <circle cx="170.6" cy="74" r="4.6"/>
       <circle cx="49.4" cy="74" r="4.6"/>
@@ -80,24 +80,24 @@
       <circle cx="49.4" cy="119.5" r="4.6"/>
       <circle cx="110" cy="154.5" r="4.6"/>
       <circle cx="110" cy="84.5" r="3.6" stroke-opacity="0.7"/>
-      <circle cx="170.6" cy="165" r="4.6" stroke="#0B1F3A"/>
-      <circle cx="49.4" cy="165" r="4.6" stroke="#0B1F3A"/>
-      <circle cx="110" cy="200" r="4.6" stroke="#0B1F3A"/>
+      <circle cx="170.6" cy="165" r="4.6" stroke="#1F2226"/>
+      <circle cx="49.4" cy="165" r="4.6" stroke="#1F2226"/>
+      <circle cx="110" cy="200" r="4.6" stroke="#1F2226"/>
     </g>
 
     <!-- neuron core (the "cognitive" centre) -->
-    <circle cx="134" cy="100" r="11" fill="#22D3EE" fill-opacity="0.18"/>
+    <circle cx="134" cy="100" r="11" fill="#F07A2A" fill-opacity="0.18"/>
     <circle cx="134" cy="100" r="7" fill="url(#core)" filter="url(#glow)"/>
 
     <!-- ground line -->
-    <path d="M30 212 L190 212" stroke="#0B1F3A" stroke-opacity="0.25" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M30 212 L190 212" stroke="#1F2226" stroke-opacity="0.25" stroke-width="1.5" stroke-linecap="round"/>
   </g>
 
   <!-- ===== WORDMARK ===== -->
   <g font-family="'Segoe UI', Montserrat, 'Helvetica Neue', Arial, sans-serif">
-    <text x="232" y="112" font-size="46" font-weight="800" fill="#0B1F3A" letter-spacing="3">COGNITIVE</text>
-    <text x="234" y="150" font-size="27" font-weight="300" fill="#0B1F3A" letter-spacing="9.5">ENGINEERING</text>
+    <text x="232" y="112" font-size="46" font-weight="800" fill="#1F2226" letter-spacing="3">COGNITIVE</text>
+    <text x="234" y="150" font-size="27" font-weight="300" fill="#1F2226" letter-spacing="9.5">ENGINEERING</text>
     <rect x="234" y="166" width="70" height="3" rx="1.5" fill="url(#synapse)"/>
-    <text x="234" y="190" font-size="13" font-weight="600" fill="#5B6B82" textLength="262" lengthAdjust="spacing">STRUCTURAL DESIGN</text>
+    <text x="234" y="190" font-size="13" font-weight="600" fill="#5E646B" textLength="262" lengthAdjust="spacing">STRUCTURAL DESIGN</text>
   </g>
 </svg>

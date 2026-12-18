@@ -2,7 +2,7 @@
 
 Static website for **Cognitive Engineering Limited**, a New Zealand structural engineering consultancy offering machine learning, structural engineering integration, harness development and full design-cycle delivery from brief to IFC drawings and construction.
 
-It uses the Cognitive Engineering brand: a navy palette with cyan-to-violet highlights, Space Grotesk and Inter fonts, and the braced-frame-with-neurons logo (`assets/logo-mark.svg` icon, `assets/logo-full.svg` full logo with wordmark).
+It uses the Cognitive Engineering brand: a dark grey palette with orange highlights and an orange dot-pattern hero, Space Grotesk and Inter fonts, and the braced-frame-with-neurons logo (`assets/logo-mark.svg` icon, `assets/logo-full.svg` full logo with wordmark).
 
 ## Pages
 
