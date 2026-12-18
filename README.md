@@ -1,8 +1,8 @@
-# Cognitive Engineering – company website
+# Cognitive Engineering Systems – company website
 
-Static website for **Cognitive Engineering Limited**, a New Zealand structural engineering consultancy offering machine learning, structural engineering integration, harness development and full design-cycle delivery from brief to IFC drawings and construction.
+Static website for **Cognitive Engineering Systems Limited (CES)**, a New Zealand structural engineering consultancy offering machine learning, structural engineering integration, harness development and full design-cycle delivery from brief to IFC drawings and construction.
 
-It uses the Cognitive Engineering brand: a dark grey palette with orange highlights and an orange dot-pattern hero, Space Grotesk and Inter fonts, and the braced-frame-with-neurons logo (`assets/logo-mark.svg` icon, `assets/logo-full.svg` full logo with wordmark).
+It uses the Cognitive Engineering Systems brand: a dark grey palette with orange highlights and an orange dot-pattern hero, Space Grotesk and Inter fonts, and the braced-frame-with-neurons logo (`assets/logo-mark.svg` icon, `assets/logo-full.svg` full logo with wordmark).
 
 ## Pages
 
@@ -25,7 +25,7 @@ There's no build step. It's plain HTML and CSS.
 - [ ] Replace every `[placeholder]`: names, phone, address, NZBN, GST and project clients.
 - [ ] Add real staff and project photos (with permission).
 - [ ] Set up a Formspree (or Netlify Forms) endpoint and replace `YOUR_FORM_ID` in `contact.html`.
-- [ ] Register the domain (e.g. `cognitiveengineering.co.nz`) and set up email.
+- [ ] Register the domain (e.g. `cognitiveengineeringsystems.co.nz`) and set up email.
 - [ ] Only list qualifications, memberships and software you actually hold or use.
 
 ## Hosting

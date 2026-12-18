@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 240" width="570" height="240">
-  <title>Cognitive Engineering — Structural Design</title>
+  <title>Cognitive Engineering Systems — Structural Design</title>
   <defs>
     <linearGradient id="synapse" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#F07A2A"/>
@@ -96,7 +96,7 @@
   <!-- ===== WORDMARK ===== -->
   <g font-family="'Segoe UI', Montserrat, 'Helvetica Neue', Arial, sans-serif">
     <text x="232" y="112" font-size="46" font-weight="800" fill="#1F2226" letter-spacing="3">COGNITIVE</text>
-    <text x="234" y="150" font-size="27" font-weight="300" fill="#1F2226" letter-spacing="9.5">ENGINEERING</text>
+    <text x="234" y="150" font-size="24" font-weight="300" fill="#1F2226" textLength="279" lengthAdjust="spacing">ENGINEERING SYSTEMS</text>
     <rect x="234" y="166" width="70" height="3" rx="1.5" fill="url(#synapse)"/>
     <text x="234" y="190" font-size="13" font-weight="600" fill="#5E646B" textLength="262" lengthAdjust="spacing">STRUCTURAL DESIGN</text>
   </g>
